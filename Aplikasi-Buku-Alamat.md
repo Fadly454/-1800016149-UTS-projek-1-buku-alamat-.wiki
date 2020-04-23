@@ -1,7 +1,7 @@
-## Nama: Muhammad Rizky Fadly
-## Nim: 1800016149
-## Kelas(matkul): C
-## Kelas Praktikum: D
+- Nama: Muhammad Rizky Fadly
+- Nim: 1800016149
+- Kelas(matkul): C
+- Kelas Praktikum: D
 
 #  Aplikasi Buku Alamat
 1. Buat Folder buku-alamat lewat cmd/terminal (run administrator)
